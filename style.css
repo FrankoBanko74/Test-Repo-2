@@ -1,0 +1,30 @@
+nav {
+    display: flex;
+    gap: 1rem;
+    border: solid 1px blue;
+    flex-wrap: nowrap;
+    flex-direction: row;
+
+
+
+
+}
+
+
+nav > * {
+    border: solid 1px green
+}
+
+
+section {
+display: flex;
+border: solid 1px red;
+align-items: center;
+gap: 1rem;
+flex-wrap: wrap;
+
+}
+
+.card{
+    background: blue;
+}
